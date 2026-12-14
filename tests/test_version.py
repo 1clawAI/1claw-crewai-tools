@@ -1,4 +1,4 @@
-# Copyright (C) 2026 1Claw
+# Copyright (C) 2026 1Claw Enterprises, Inc.
 # SPDX-License-Identifier: Apache-2.0
 """The package version must match the one that will be published."""
 
